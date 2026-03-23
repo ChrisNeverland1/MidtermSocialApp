@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1009673693441",
+    "project_id": "socmedgroup",
+    "storage_bucket": "socmedgroup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009673693441:android:411ad377dbcc58c3869300",
+        "android_client_info": {
+          "package_name": "com.example.socmedgroup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz0yh77EjCQaMES9Q-9xtFIasq1AAwnno"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
